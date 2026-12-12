@@ -33,8 +33,8 @@ const productDetails = {
     price: "₹100"
   },
 
-  "product6.jpg": {
-    name: "Butterfly Charm",
+  "IMG-20261212-WA0010.jpg.jpeg": {
+    name: "Octopus",
     price: "₹130"
   },
 
