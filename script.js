@@ -1,9 +1,53 @@
+
 const instagram = "https://www.instagram.com/bloom.ora26/";
 
 const gallery = document.getElementById("productGrid");
 
 const repoAPI =
   "https://api.github.com/repos/bloomorahandmade/bloomoraa/contents/assets";
+
+// EDIT YOUR PRODUCT DETAILS HERE
+const productDetails = {
+  "product1.jpg": {
+    name: "Floral Heart",
+    price: "₹80"
+  },
+
+  "product2.jpg": {
+    name: "Pink Blossom",
+    price: "₹130"
+  },
+
+  "product3.jpg": {
+    name: "Blue Daisy",
+    price: "₹130"
+  },
+
+  "product4.jpg": {
+    name: "Pearl Flower",
+    price: "₹80"
+  },
+
+  "product5.jpg": {
+    name: "Pastel Garden",
+    price: "₹130"
+  },
+
+  "product6.jpg": {
+    name: "Butterfly Charm",
+    price: "₹130"
+  },
+
+  "product7.jpg": {
+    name: "Tulip Bouquet",
+    price: "₹130"
+  },
+
+  "product8.jpg": {
+    name: "Daisy Charm",
+    price: "₹80"
+  }
+};
 
 async function loadProducts() {
   if (!gallery) {
@@ -23,7 +67,9 @@ async function loadProducts() {
     const photos = files
       .filter(file =>
         file.type === "file" &&
-        /\.(jpg|jpeg|png|webp|gif|avif)$/i.test(file.name)
+        /\.(jpg|jpeg|png|webp|gif|avif)$/i.test(file.name) &&
+        file.name.toLowerCase() !== "about.jpg" &&
+        file.name.toLowerCase() !== "bloomora-banner.jpg"
       )
       .sort((a, b) => a.name.localeCompare(b.name));
 
@@ -38,10 +84,23 @@ async function loadProducts() {
       const item = document.createElement("div");
       item.className = "product";
 
+      const details = productDetails[photo.name] || {
+        name: "Handmade Creation",
+        price: "DM for price"
+      };
+
       const img = document.createElement("img");
       img.src = photo.download_url;
-      img.alt = "Handmade creation";
+      img.alt = details.name;
       img.loading = "lazy";
+
+      const name = document.createElement("h3");
+      name.className = "product-name";
+      name.textContent = details.name;
+
+      const price = document.createElement("p");
+      price.className = "product-price";
+      price.textContent = details.price;
 
       const link = document.createElement("a");
       link.className = "button";
@@ -56,7 +115,10 @@ async function loadProducts() {
       };
 
       item.appendChild(img);
+      item.appendChild(name);
+      item.appendChild(price);
       item.appendChild(link);
+
       gallery.appendChild(item);
     });
 
@@ -68,3 +130,4 @@ async function loadProducts() {
 }
 
 loadProducts();
+
