@@ -107,8 +107,7 @@ async function loadProducts() {
       link.href = instagram;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
-      link.textContent = "DM US TO KNOW THE PRICE ↗";
-
+      link.textContent = ""DM US TO ORDER ↗";
       img.onerror = () => {
         console.error("Image failed:", photo.name);
         item.remove();
