@@ -18,9 +18,9 @@ const productDetails = {
     price: "₹130"
   },
 
-  "product3.jpg": {
-    name: "Blue Daisy",
-    price: "₹130"
+  "IMG_20261102_010046.jpg.jpeg": {
+    name: "Heart",
+    price: "₹70"
   },
 
   "product4.jpg": {
