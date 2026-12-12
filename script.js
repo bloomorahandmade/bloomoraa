@@ -8,7 +8,7 @@ const repoAPI =
 
 // EDIT YOUR PRODUCT DETAILS HERE
 const productDetails = {
-  "product1.jpg": {
+  "Octopus.png": {
     name: "Floral Heart",
     price: "₹80"
   },
