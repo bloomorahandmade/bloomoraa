@@ -28,9 +28,9 @@ const productDetails = {
     price: "₹100"
   },
 
-  "product5.jpg": {
-    name: "Pastel Garden",
-    price: "₹130"
+  "Bloomora Plush Flower Keychains.png": {
+    name: "Lily",
+    price: "₹100"
   },
 
   "product6.jpg": {
