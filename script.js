@@ -13,7 +13,7 @@ const productDetails = {
     price: "₹80"
   },
 
-  "product2.jpg": {
+  "IMG_3691.jpg.jpeg": {
     name: "Pink Blossom",
     price: "₹130"
   },
