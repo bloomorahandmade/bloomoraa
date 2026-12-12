@@ -8,7 +8,7 @@ const repoAPI =
 
 // EDIT YOUR PRODUCT DETAILS HERE
 const productDetails = {
-  "Octopus.png": {
+  "assets/Bloomora Plush Flower Keychains.png": {
     name: "Floral Heart",
     price: "₹80"
   },
