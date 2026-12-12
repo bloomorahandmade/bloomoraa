@@ -23,9 +23,9 @@ const productDetails = {
     price: "₹70"
   },
 
-  "product4.jpg": {
-    name: "Pearl Flower",
-    price: "₹80"
+  "888014295_1003682002061202_5259967579677912252_n_edited.jpg": {
+    name: "Bloom",
+    price: "₹100"
   },
 
   "product5.jpg": {
